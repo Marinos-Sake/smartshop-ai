@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+
+# Environment Variables and Secrets
+.env
+.env.*
+!.env.example
+
+# PyCharm
+.idea/
+
+# Testing and Cache
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+
+# Logs
+*.log
+
+# Windows and macOS
+Thumbs.db
+.DS_Store
+
+# Temporary Word files
+~$*.docx
