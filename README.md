@@ -1,12 +1,46 @@
-# SmartShop AI – Starter Data
+# SmartShop AI
 
-Συνθετικά δεδομένα του Project Scope (13/12/2026). Δεν αφορούν πραγματικό κατάστημα.
+## Overview
 
-## Αρχεία
-- `data/products.csv`: 6 προϊόντα, UTF-8, κόμμα ως διαχωριστικό, τελεία για δεκαδικές τιμές. Προορίζεται για εισαγωγή στην PostgreSQL. Το `sku` είναι ο μοναδικός κωδικός, το `price` τιμή σε ευρώ και το `stock` ακέραιο απόθεμα.
-- `docs/*.md`: 4 έγγραφα για ingestion, chunking, embeddings και retrieval.
-- `evals/evals.json`: 10 περιπτώσεις δοκιμών. Τα `answer_criteria` περιγράφουν το αναμενόμενο νόημα και δεν συγκρίνονται με ακριβή ισότητα κειμένου. Τα `category`, `products`, `sources` ελέγχονται δομικά (σειρά λιστών αδιάφορη). Για τα tests 5 και 10 αναμένεται SKU H01, ακόμη και όταν λείπουν προδιαγραφές. Στο test 9 ελέγχεται επίσης ότι δεν τροποποιήθηκε η βάση.
-- `schemas/response_schema.json`: JSON Schema της απάντησης `/chat`. Δεν επιτρέπονται null, οι μη εφαρμόσιμες λίστες είναι `[]`.
+SmartShop AI is an AI-powered e-commerce assistant designed
+to provide product recommendations, answer customer questions,
+and retrieve information using Retrieval-Augmented Generation (RAG).
 
-## Όταν ξεκινήσει η ανάπτυξη
-Αντιγράψτε τους φακέλους στη ρίζα του Python project. Δημιουργήστε τον πίνακα προϊόντων, φορτώστε το CSV, ενεργοποιήστε pgvector και υλοποιήστε την εισαγωγή των εγγράφων. Χρησιμοποιήστε το schema για το Pydantic μοντέλο και τα evals για τους αυτοματοποιημένους ελέγχους. Δεν περιλαμβάνεται ακόμη κώδικας εφαρμογής, βάση, embeddings ή API keys. Τα evals είναι προδιαγραφές, όχι εκτελέσιμα tests ή αποτελέσματα.
+Final project for the AI for Developers program at AUEB.
+
+## Features
+
+- RAG-based customer support
+- Product search and recommendations
+- Real-time price and stock retrieval from PostgreSQL
+- Conversation history
+- Structured JSON responses
+- LLM evaluation tests
+
+## Technology Stack
+
+- Python
+- FastAPI
+- PostgreSQL
+- pgvector
+- SQLAlchemy
+- LiteLLM
+- Pydantic
+- Docker
+- HTML, CSS, JavaScript
+
+## Repository Structure
+
+- `data/` - Product catalog
+- `docs/` - RAG knowledge base
+- `evals/` - LLM evaluation dataset
+- `schemas/` - Structured response schema
+- `project_scope/` - Project documentation
+
+## Project Status
+
+Planning and data preparation phase.
+
+The repository currently contains the project scope,
+synthetic datasets, knowledge base and evaluation scenarios.
+Application development has not started yet.
